@@ -4,8 +4,6 @@
 }
 
 .left, .right{
-    width: 100px;
-    height: 100px;
     border: 2px solid rgb(145, 6, 6);
     /* border-radius: 5px; */
     border-radius: 10px 5px 20px 0px;
